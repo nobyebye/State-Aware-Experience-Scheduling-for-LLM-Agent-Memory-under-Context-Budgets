@@ -66,7 +66,7 @@ def main():
     cfg['model']['model'] = a.model
     cfg['model']['extra_body'] = {'provider': {'order': [pick[0]], 'allow_fallbacks': False}}
     cfg['price_usd_per_mtok'] = {'input': round(pick[1], 4), 'output': round(pick[2], 4)}
-    cfg['prism']['js_table'] = f'results/bb_{s}/js_table.json'
+    cfg['prism']['js_table'] = f'results/pub/bb_{s}/js_table.json'
     out = ROOT / 'configs' / f'bb_{s}.json'
     out.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'{a.model}: provider {pick[0]}, wrote {out.relative_to(ROOT)} (slug {s})')

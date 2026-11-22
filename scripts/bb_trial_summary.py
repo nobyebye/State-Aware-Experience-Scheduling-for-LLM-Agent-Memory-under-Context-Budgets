@@ -1,4 +1,4 @@
-"""Summarise third-backbone trial runs and apply the pre-set selection rule. Usage: python scripts/bb_trial_summary.py results/bb_trial/*.jsonl"""
+"""Summarise third-backbone trial runs and apply the pre-set selection rule. Usage: python scripts/bb_trial_summary.py results/pub/bb_trial/*.jsonl"""
 import collections
 import json
 import sys
