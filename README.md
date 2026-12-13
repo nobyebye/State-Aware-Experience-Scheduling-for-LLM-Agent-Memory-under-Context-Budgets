@@ -1,8 +1,37 @@
 # 面向大语言模型智能体记忆的状态感知经验调度方法：实验代码
 
-本目录是按开题报告（docs/开题报告_经验调度_20261025.docx）编写的全部实验代码：经验记忆库的构建与检索、
-经验条目与指令单元的联合调度（PRISM），以及对比方法、消融与统计分析。
-旧仓库（E:\硕士毕业论文）的代码不再使用，只沿用公开数据集原始文件与固定的题目划分。
+本仓库包含硕士论文 *State-Aware Experience Scheduling for LLM Agent Memory under Context Budgets*
+的实验代码。论文附录引用的代码快照为 [`164b765`](https://github.com/nobyebye/State-Aware-Experience-Scheduling-for-LLM-Agent-Memory-under-Context-Budgets/tree/164b765148f54e117a6fd1fb990b60f36bf32bd7)。
+主分支在该快照上补充了分析与绘图脚本、Windows 下的 MySQL 进程锁，以及用于保持实验指纹一致的换行设置。
+
+## 复核论文结果
+
+安装主程序依赖后，在仓库根目录运行以下命令即可用已归档的 5,700 条测试记录复核 PRISM-JS 的成功率差和功效分析。无需 Docker、API 密钥或模型调用。
+
+```bash
+python -m pip install -r requirements.txt
+python analysis/power_appendix.py --runs reports/js_formal_test.csv --a js@8 --b full
+```
+
+在 114 道题、100 个题目组上，PRISM-JS 相对完整记忆的成功率差为 +0.09 个百分点，95% 置信区间为 [−6.33, +6.43] 个百分点。区间下限低于 −5 个百分点，未能确认非劣性。
+
+| 实验 | 实现和分析入口 |
+|---|---|
+| PRISM 与 PRISM-bundle | `src/prism_thesis/policies/prism.py`、`analysis/bundle_check.py` |
+| PRISM-JS 联合省略搜索与校准 | `src/prism_thesis/policies/joint.py`、`analysis/js_search.py`、`analysis/js_calibrate.py`、`scripts/run_js_pilot.sh`、`scripts/run_js_formal.sh` |
+| 修订策略与分题型校准 | `scripts/run_js2.sh`、`scripts/run_js2s.sh`、`analysis/js2s_table.py`、`analysis/js2s_compare.py` |
+| 70B 迁移与对照 | `configs/transfer_70b*.json`、`scripts/run_js70x.sh`、`analysis/js70x_compare.py` |
+
+**运行前请注意**，上述实验 Shell 脚本包含付费模型调用。`scripts/run_queue.sh` 还会自动提交并推送报告。离线复核无需运行这些脚本。
+
+`reports/` 保存部分批次的精简 CSV、策略表和报告。完整逐轮 JSONL 轨迹及冻结经验库需另行提供或通过实验生成。
+使用原始记录时，`results/js_test_analysis/analyze_js_test.py` 和同目录的 `breakdown.py` 读取正式测试记录
+`results/js_test_analysis/formal_test.jsonl`（运行脚本产生的 `results/js/formal_test.jsonl`）。
+`results/js_reports/state_tokens.py` 接收校准 JSONL 路径作为参数。
+`results/js2/power_and_strata.py` 还需 `results/js2/calib.jsonl` 和 `results/js2/test.jsonl`。
+
+绘图和正式测试分析另需 `python -m pip install matplotlib`。进入 `figures/` 后分别运行六个 `make_*.py` 脚本，可从随附的汇总值生成七张统计图。
+其中 `make_token_figure.py` 根据归档的开发集分项均值重建，原版绘图脚本未收录。图中总计在各分项求和后取整。
 
 ## 目录
 
@@ -98,7 +127,7 @@ python -m prism_thesis run --split memory --conditions nomem --reps 2 --out resu
   与当前题目同组的条目一律排除。
 - **条件**：`nomem` 无记忆；`full` 完整记忆注入（ExpeL 式，非劣检验与风险估计的参照）；`phase_switch` 与 PRISM
   使用状态感知检索（初始只取示例与洞见，出错后按签名取修复经验，单调保留）；`static`、`random_drop`、
-  `llmlingua2` 与消融使用任务开始时的检索。经验在官方布局下放在第一条用户消息的任务指令之前，在 PRISM 中放在末尾临时块。
+  `llmlingua2` 与消融使用任务开始时的检索。正式 PRISM 和 PRISM-JS 把经验放在第一条用户消息的任务指令之前，`prism-tail` 消融将其放在末尾临时块。
 - **风险表**的组包括指令组与经验组（`exp_top1`、`exp_rest`、`insight`、`repair`）；`ablate:exp_top1@initial` 等
   照常估计。检索为空的经验组不算暴露。
 - **k 的敏感性**：任何条件后加 `#k=N` 覆盖 `memory.k_examples`，例如 `full#k=1,prism@4#k=1`，

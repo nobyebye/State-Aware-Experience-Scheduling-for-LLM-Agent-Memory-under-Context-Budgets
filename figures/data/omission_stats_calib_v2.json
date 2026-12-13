@@ -1,0 +1,188 @@
+{
+"req": {
+"full|initial|query": 1840,
+"full|after_success|query": 1820,
+"prism@1|initial|query": 1840,
+"prism@1|after_success|query": 1787,
+"prism@2|initial|query": 1840,
+"prism@2|after_success|query": 1785,
+"prism@4|initial|query": 1840,
+"prism@4|after_error|query": 204,
+"prism@4|after_success|query": 1789,
+"prism@8|initial|query": 1840,
+"prism@8|after_success|query": 1784,
+"prism@1|after_error|query": 209,
+"prism@8|after_error|query": 221,
+"prism@16|initial|query": 1840,
+"prism@16|after_success|query": 1886,
+"full|initial|modify": 880,
+"full|after_error|modify": 421,
+"prism@1|initial|modify": 880,
+"prism@1|after_error|modify": 467,
+"prism@1|after_success|modify": 740,
+"prism@2|initial|modify": 880,
+"prism@2|after_success|modify": 734,
+"prism@4|initial|modify": 880,
+"prism@4|after_error|modify": 456,
+"prism@16|initial|modify": 880,
+"prism@16|after_error|modify": 521,
+"prism@16|after_success|modify": 739,
+"prism@8|initial|modify": 880,
+"prism@8|after_error|modify": 434,
+"full|after_error|query": 119,
+"full|after_success|modify": 713,
+"prism@4|after_success|modify": 721,
+"prism@8|after_success|modify": 760,
+"prism@2|after_error|query": 219,
+"prism@16|after_error|query": 169,
+"prism@2|after_error|modify": 473
+},
+"fallback": {
+"prism@4|after_error|query": 204,
+"prism@1|after_error|query": 209,
+"prism@8|after_error|query": 221,
+"prism@1|after_error|modify": 467,
+"prism@4|after_error|modify": 456,
+"prism@16|after_error|modify": 521,
+"prism@8|after_error|modify": 434,
+"prism@1|after_success|modify": 193,
+"prism@4|after_success|modify": 216,
+"prism@2|after_success|modify": 198,
+"prism@8|after_success|modify": 241,
+"prism@16|after_success|modify": 175,
+"prism@2|after_error|query": 219,
+"prism@16|after_error|query": 169,
+"prism@2|after_error|modify": 473
+},
+"drop": {
+"prism@8|initial|query|answer_query": 1840,
+"prism@8|after_success|query|fn_other": 1722,
+"prism@16|initial|query|insight": 1790,
+"prism@16|after_success|query|exp_rest": 1846,
+"prism@2|initial|modify|rounds": 880,
+"prism@2|after_success|modify|answer_query": 403,
+"prism@4|initial|modify|exp_rest": 880,
+"prism@16|initial|modify|answer_query": 880,
+"prism@16|initial|modify|exp_rest": 880,
+"prism@16|initial|modify|exp_top1": 580,
+"prism@16|after_success|modify|exp_rest": 564,
+"prism@16|after_success|modify|insight": 551,
+"prism@8|initial|modify|answer_query": 880,
+"prism@8|initial|modify|exp_rest": 880,
+"prism@8|initial|modify|rounds": 880,
+"prism@4|after_success|modify|schema": 395,
+"prism@8|after_success|modify|insight": 10,
+"prism@8|after_success|modify|schema": 10,
+"prism@16|initial|modify|insight": 300,
+"prism@16|after_success|modify|fn_other": 318,
+"prism@16|after_success|modify|answer_query": 114,
+"prism@16|after_success|modify|schema": 111,
+"prism@8|after_success|modify|answer_query": 416,
+"prism@8|after_success|modify|exp_rest": 509,
+"prism@8|after_success|query|answer_query": 60,
+"prism@16|after_success|query|exp_top1": 40,
+"prism@16|initial|query|fn_other": 50,
+"prism@16|after_success|modify|rounds": 3,
+"prism@4|after_success|modify|answer_query": 13
+},
+"tok": {
+"full|initial": [
+1135.9779411764705,
+2720
+],
+"full|after_success": [
+1280.1760757994473,
+2533
+],
+"prism@1|initial": [
+858.6360294117648,
+2720
+],
+"prism@1|after_success": [
+1026.4994064107636,
+2527
+],
+"prism@2|initial": [
+856.3713235294117,
+2720
+],
+"prism@2|after_success": [
+1021.428344581183,
+2519
+],
+"prism@4|initial": [
+781.3198529411765,
+2720
+],
+"prism@4|after_error": [
+1220.85,
+660
+],
+"prism@4|after_success": [
+1014.3402390438247,
+2510
+],
+"prism@8|initial": [
+751.0551470588235,
+2720
+],
+"prism@8|after_success": [
+919.3207547169811,
+2544
+],
+"prism@1|after_error": [
+1218.4511834319526,
+676
+],
+"prism@8|after_error": [
+1227.9725190839695,
+655
+],
+"prism@16|initial": [
+674.0698529411765,
+2720
+],
+"prism@16|after_success": [
+731.6038095238096,
+2625
+],
+"full|after_error": [
+1248.9259259259259,
+540
+],
+"prism@16|after_error": [
+1234.636231884058,
+690
+],
+"prism@2|after_error": [
+1208.736994219653,
+692
+]
+},
+"runtok": {
+"full": [
+2576.0904411764704,
+2720
+],
+"prism@1": [
+2115.1202205882355,
+2720
+],
+"prism@2": [
+2109.8360294117647,
+2720
+],
+"prism@4": [
+2013.5827205882354,
+2720
+],
+"prism@8": [
+1906.5970588235293,
+2720
+],
+"prism@16": [
+1693.3194852941176,
+2720
+]
+}
+}

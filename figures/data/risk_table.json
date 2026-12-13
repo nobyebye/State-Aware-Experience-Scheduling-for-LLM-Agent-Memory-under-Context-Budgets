@@ -1,0 +1,1743 @@
+{
+ "entries": {
+  "answer_query|after_success|query": 5.020149089508718,
+  "answer_query|after_success|modify": 1.7248941318814166,
+  "answer_query|after_success|any": 3.0303030303030294,
+  "answer_query|any|query": 12.38095238095238,
+  "answer_query|any|modify": 4.6515503875968935,
+  "answer_query|any|any": 8.24742268041237,
+  "answer_query|initial|query": 6.965594325668946,
+  "answer_query|initial|modify": 2.3150839793281612,
+  "answer_query|initial|any": 4.085115864527626,
+  "empty_scalar|after_error|any": 7.321183800623047,
+  "empty_scalar|after_success|query": 8.080993761140816,
+  "empty_scalar|after_success|modify": 9.523809523809524,
+  "empty_scalar|after_success|any": 6.873306568860685,
+  "empty_scalar|any|query": 15.090090090090087,
+  "empty_scalar|any|modify": 9.420893719806752,
+  "empty_scalar|any|any": 11.057729750778815,
+  "empty_scalar|initial|query": 12.698660714285708,
+  "empty_scalar|initial|modify": 12.381257631257627,
+  "empty_scalar|initial|any": 10.396039603960396,
+  "exp_rest|after_error|any": 4.166666666666666,
+  "exp_rest|after_success|query": 11.184367167919797,
+  "exp_rest|after_success|modify": 5.0,
+  "exp_rest|after_success|any": 7.679738562091503,
+  "exp_rest|any|query": 19.35483870967742,
+  "exp_rest|any|modify": 13.043478260869565,
+  "exp_rest|any|any": 15.044485678941857,
+  "exp_rest|initial|query": 17.6056338028169,
+  "exp_rest|initial|modify": 2.314814814814814,
+  "exp_rest|initial|any": 10.937631523569022,
+  "exp_top1|after_success|query": 10.95254403131115,
+  "exp_top1|after_success|modify": 11.30952380952381,
+  "exp_top1|after_success|any": 8.876811594202897,
+  "exp_top1|any|query": 12.5,
+  "exp_top1|any|modify": 6.666666666666665,
+  "exp_top1|any|any": 9.104938271604937,
+  "exp_top1|initial|query": 16.441516516516515,
+  "exp_top1|initial|modify": 9.195402298850574,
+  "exp_top1|initial|any": 12.547540006809657,
+  "fn_other|after_error|any": 5.000338753387529,
+  "fn_other|after_success|query": 5.11111111111111,
+  "fn_other|after_success|modify": 5.051054018445314,
+  "fn_other|after_success|any": 3.91156462585034,
+  "fn_other|any|query": 15.404040404040403,
+  "fn_other|any|modify": 7.777777777777777,
+  "fn_other|any|any": 10.89758566978193,
+  "fn_other|initial|query": 15.641260162601625,
+  "fn_other|initial|modify": 17.677556818181806,
+  "fn_other|initial|any": 13.9367816091954,
+  "fn_predicted|after_error|any": 6.666666666666665,
+  "fn_predicted|after_success|query": 9.701492537313431,
+  "fn_predicted|after_success|any": 6.372549019607843,
+  "fn_predicted|any|query": 7.0781540673093115,
+  "fn_predicted|any|modify": 12.222222222222221,
+  "fn_predicted|any|any": 6.737688262012909,
+  "fn_predicted|initial|query": 10.256410256410255,
+  "fn_predicted|initial|modify": 2.3809523809523805,
+  "fn_predicted|initial|any": 7.333333333333333,
+  "insight|after_success|query": 11.11111111111111,
+  "insight|after_success|modify": 4.166666666666666,
+  "insight|after_success|any": 7.590804913824716,
+  "insight|any|query": 15.909647950089118,
+  "insight|any|modify": 12.318840579710145,
+  "insight|any|any": 12.886760033715875,
+  "insight|initial|query": 11.667288557213922,
+  "insight|initial|modify": 10.346623563218364,
+  "insight|initial|any": 8.585858585858585,
+  "modify_answer|after_error|any": 7.427536231884056,
+  "modify_answer|after_success|query": 17.361111111111107,
+  "modify_answer|after_success|modify": 6.372549019607843,
+  "modify_answer|after_success|any": 12.772715472481824,
+  "modify_answer|any|query": 10.677083333333332,
+  "modify_answer|any|modify": 2.941176470588235,
+  "modify_answer|any|any": 6.944444444444444,
+  "modify_answer|initial|query": 8.70646766169154,
+  "modify_answer|initial|modify": 3.175366300366289,
+  "modify_answer|initial|any": 5.864372895622892,
+  "observe|after_error|any": 4.301307007786425,
+  "observe|after_success|query": 8.333333333333332,
+  "observe|after_success|modify": 4.4125816993463935,
+  "observe|after_success|any": 5.752346473585409,
+  "observe|any|query": 15.833674863387973,
+  "observe|any|modify": 1.2499999999999998,
+  "observe|any|any": 10.416666666666666,
+  "observe|initial|query": 8.466089466089459,
+  "observe|initial|modify": 12.745098039215685,
+  "observe|initial|any": 7.723786773950211,
+  "one_stmt|after_error|any": 4.4974206349206325,
+  "one_stmt|after_success|query": 11.76470588235294,
+  "one_stmt|after_success|modify": 5.88235294117647,
+  "one_stmt|after_success|any": 8.567089452603469,
+  "one_stmt|any|query": 11.11111111111111,
+  "one_stmt|any|modify": 17.857142857142858,
+  "one_stmt|any|any": 9.861181972789113,
+  "one_stmt|initial|query": 17.6056338028169,
+  "one_stmt|initial|modify": 10.666666666666664,
+  "one_stmt|initial|any": 13.33333333333333,
+  "repair|after_error|any": 6.306306306306306,
+  "repair|after_success|query": 9.722222222222221,
+  "repair|after_success|modify": 12.318840579710145,
+  "repair|after_success|any": 8.58991228070175,
+  "repair|any|query": 17.708333333333332,
+  "repair|any|modify": 4.761904761904762,
+  "repair|any|any": 12.079720737977615,
+  "repair|initial|query": 12.987092564298445,
+  "repair|initial|modify": 11.668209876543187,
+  "repair|initial|any": 10.151695526695521,
+  "rounds|after_error|any": 4.637681159420288,
+  "rounds|after_success|query": 10.677250267094013,
+  "rounds|after_success|modify": 3.6231884057971007,
+  "rounds|after_success|any": 7.291666666666664,
+  "rounds|any|query": 14.64696969696969,
+  "rounds|any|modify": 5.88235294117647,
+  "rounds|any|any": 10.280456684562868,
+  "rounds|initial|query": 8.45070422535211,
+  "rounds|initial|modify": 1.5625,
+  "rounds|initial|any": 4.943502824858756,
+  "schema|after_error|any": 6.730769230769231,
+  "schema|after_success|query": 13.513839926883401,
+  "schema|after_success|modify": 3.086778639104215,
+  "schema|after_success|any": 9.166666666666666,
+  "schema|any|query": 58.081168831168824,
+  "schema|any|modify": 49.49567099567099,
+  "schema|any|any": 52.33924169928954,
+  "schema|initial|query": 20.09149207628256,
+  "schema|initial|modify": 14.444444444444443,
+  "schema|initial|any": 15.477216748768457,
+  "scope|after_success|query": 11.11111111111111,
+  "scope|after_success|modify": 5.0,
+  "scope|after_success|any": 7.84313725490196,
+  "scope|any|query": 8.743169398907105,
+  "scope|any|modify": 14.166666666666666,
+  "scope|any|any": 7.7560559454003615,
+  "scope|initial|query": 10.045662100456621,
+  "scope|initial|modify": 16.049382716049383,
+  "scope|initial|any": 9.455236486486482
+ },
+ "merged": [],
+ "meta": {
+  "control": "full",
+  "b": 10000,
+  "seed": 20261022,
+  "n_records": 15290,
+  "min_exposed_groups": 10,
+  "coverage": {
+   "answer_query+empty_scalar|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 10,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "answer_query+empty_scalar|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 12,
+    "exposed_tasks": 9,
+    "exposed_groups": 9
+   },
+   "answer_query+empty_scalar|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 22,
+    "exposed_tasks": 15,
+    "exposed_groups": 15
+   },
+   "answer_query+empty_scalar|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "answer_query+empty_scalar|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "answer_query+empty_scalar|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 210,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "answer_query+empty_scalar|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "answer_query+empty_scalar|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "answer_query+empty_scalar|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "answer_query+empty_scalar|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "answer_query+empty_scalar|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "answer_query+empty_scalar|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "answer_query|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "answer_query|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 7,
+    "exposed_tasks": 4,
+    "exposed_groups": 4
+   },
+   "answer_query|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 15,
+    "exposed_tasks": 9,
+    "exposed_groups": 9
+   },
+   "answer_query|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 150,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "answer_query|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 60,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "answer_query|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 210,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "answer_query|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "answer_query|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "answer_query|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "answer_query|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "answer_query|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "answer_query|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "empty_scalar|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 9,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "empty_scalar|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "empty_scalar|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 17,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "empty_scalar|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 75,
+    "exposed_groups": 46
+   },
+   "empty_scalar|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "empty_scalar|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 210,
+    "exposed_tasks": 106,
+    "exposed_groups": 63
+   },
+   "empty_scalar|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "empty_scalar|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "empty_scalar|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "empty_scalar|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "empty_scalar|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "empty_scalar|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_rest|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "exp_rest|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 12,
+    "exposed_tasks": 7,
+    "exposed_groups": 7
+   },
+   "exp_rest|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 20,
+    "exposed_tasks": 12,
+    "exposed_groups": 12
+   },
+   "exp_rest|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 150,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "exp_rest|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "exp_rest|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 211,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "exp_rest|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_rest|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_rest|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_rest|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_rest|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_rest|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_top1+insight|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 7,
+    "exposed_tasks": 4,
+    "exposed_groups": 4
+   },
+   "exp_top1+insight|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 7,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "exp_top1+insight|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 14,
+    "exposed_tasks": 9,
+    "exposed_groups": 9
+   },
+   "exp_top1+insight|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "exp_top1+insight|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "exp_top1+insight|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 210,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "exp_top1+insight|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_top1+insight|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_top1+insight|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_top1+insight|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_top1+insight|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_top1+insight|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_top1|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 5,
+    "exposed_tasks": 4,
+    "exposed_groups": 4
+   },
+   "exp_top1|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 10,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "exp_top1|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 15,
+    "exposed_tasks": 10,
+    "exposed_groups": 10
+   },
+   "exp_top1|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "exp_top1|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 32,
+    "exposed_groups": 18
+   },
+   "exp_top1|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 210,
+    "exposed_tasks": 108,
+    "exposed_groups": 65
+   },
+   "exp_top1|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_top1|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_top1|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_top1|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_top1|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_top1|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "fn_other|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 10,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "fn_other|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "fn_other|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 18,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "fn_other|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 147,
+    "exposed_tasks": 75,
+    "exposed_groups": 46
+   },
+   "fn_other|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 62,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "fn_other|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 209,
+    "exposed_tasks": 106,
+    "exposed_groups": 63
+   },
+   "fn_other|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "fn_other|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "fn_other|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "fn_other|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "fn_other|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "fn_other|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "fn_predicted|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 7,
+    "exposed_tasks": 4,
+    "exposed_groups": 4
+   },
+   "fn_predicted|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 9,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "fn_predicted|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 16,
+    "exposed_tasks": 10,
+    "exposed_groups": 10
+   },
+   "fn_predicted|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 127,
+    "exposed_tasks": 64,
+    "exposed_groups": 41
+   },
+   "fn_predicted|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 18,
+    "exposed_tasks": 9,
+    "exposed_groups": 9
+   },
+   "fn_predicted|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 145,
+    "exposed_tasks": 73,
+    "exposed_groups": 50
+   },
+   "fn_predicted|any|query": {
+    "runs": 154,
+    "exposed_runs": 130,
+    "exposed_tasks": 65,
+    "exposed_groups": 42
+   },
+   "fn_predicted|any|modify": {
+    "runs": 66,
+    "exposed_runs": 22,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "fn_predicted|any|any": {
+    "runs": 220,
+    "exposed_runs": 152,
+    "exposed_tasks": 76,
+    "exposed_groups": 53
+   },
+   "fn_predicted|initial|query": {
+    "runs": 154,
+    "exposed_runs": 130,
+    "exposed_tasks": 65,
+    "exposed_groups": 42
+   },
+   "fn_predicted|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 22,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "fn_predicted|initial|any": {
+    "runs": 220,
+    "exposed_runs": 152,
+    "exposed_tasks": 76,
+    "exposed_groups": 53
+   },
+   "insight|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 10,
+    "exposed_tasks": 7,
+    "exposed_groups": 7
+   },
+   "insight|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "insight|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 18,
+    "exposed_tasks": 12,
+    "exposed_groups": 12
+   },
+   "insight|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 150,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "insight|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 62,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "insight|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 212,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "insight|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "insight|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "insight|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "insight|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "insight|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "insight|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "modify_answer|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 8,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "modify_answer|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "modify_answer|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 16,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "modify_answer|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 147,
+    "exposed_tasks": 75,
+    "exposed_groups": 46
+   },
+   "modify_answer|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "modify_answer|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 208,
+    "exposed_tasks": 106,
+    "exposed_groups": 63
+   },
+   "modify_answer|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "modify_answer|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "modify_answer|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "modify_answer|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "modify_answer|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "modify_answer|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "observe|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "observe|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 9,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "observe|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 17,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "observe|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 150,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "observe|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "observe|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 211,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "observe|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "observe|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "observe|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "observe|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "observe|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "observe|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "one_stmt+scope|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 9,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "one_stmt+scope|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "one_stmt+scope|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 17,
+    "exposed_tasks": 10,
+    "exposed_groups": 10
+   },
+   "one_stmt+scope|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 151,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "one_stmt+scope|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 58,
+    "exposed_tasks": 30,
+    "exposed_groups": 16
+   },
+   "one_stmt+scope|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 209,
+    "exposed_tasks": 106,
+    "exposed_groups": 63
+   },
+   "one_stmt+scope|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "one_stmt+scope|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "one_stmt+scope|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "one_stmt+scope|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "one_stmt+scope|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "one_stmt+scope|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "one_stmt|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "one_stmt|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 9,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "one_stmt|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 17,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "one_stmt|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "one_stmt|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 60,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "one_stmt|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 209,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "one_stmt|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "one_stmt|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "one_stmt|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "one_stmt|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "one_stmt|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "one_stmt|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "repair|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 7,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "repair|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 11,
+    "exposed_tasks": 7,
+    "exposed_groups": 7
+   },
+   "repair|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 18,
+    "exposed_tasks": 12,
+    "exposed_groups": 12
+   },
+   "repair|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 148,
+    "exposed_tasks": 75,
+    "exposed_groups": 46
+   },
+   "repair|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 60,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "repair|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 208,
+    "exposed_tasks": 106,
+    "exposed_groups": 63
+   },
+   "repair|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "repair|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "repair|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "repair|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "repair|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "repair|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "rounds|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 10,
+    "exposed_tasks": 7,
+    "exposed_groups": 7
+   },
+   "rounds|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 6,
+    "exposed_tasks": 4,
+    "exposed_groups": 4
+   },
+   "rounds|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 16,
+    "exposed_tasks": 11,
+    "exposed_groups": 11
+   },
+   "rounds|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 150,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "rounds|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 62,
+    "exposed_tasks": 32,
+    "exposed_groups": 18
+   },
+   "rounds|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 212,
+    "exposed_tasks": 108,
+    "exposed_groups": 65
+   },
+   "rounds|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "rounds|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "rounds|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "rounds|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "rounds|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "rounds|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "schema|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 8,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "schema|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 8,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "schema|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 16,
+    "exposed_tasks": 12,
+    "exposed_groups": 12
+   },
+   "schema|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "schema|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 62,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "schema|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 211,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "schema|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "schema|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "schema|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "schema|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "schema|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "schema|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "scope|after_error|query": {
+    "runs": 154,
+    "exposed_runs": 7,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "scope|after_error|modify": {
+    "runs": 66,
+    "exposed_runs": 7,
+    "exposed_tasks": 4,
+    "exposed_groups": 4
+   },
+   "scope|after_error|any": {
+    "runs": 220,
+    "exposed_runs": 14,
+    "exposed_tasks": 9,
+    "exposed_groups": 9
+   },
+   "scope|after_success|query": {
+    "runs": 154,
+    "exposed_runs": 150,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "scope|after_success|modify": {
+    "runs": 66,
+    "exposed_runs": 59,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "scope|after_success|any": {
+    "runs": 220,
+    "exposed_runs": 209,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "scope|any|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "scope|any|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "scope|any|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "scope|initial|query": {
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "scope|initial|modify": {
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "scope|initial|any": {
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   }
+  },
+  "interactions": {
+   "answer_query+empty_scalar|after_error|any": {
+    "estimate": -0.0015151515151515089,
+    "low": -0.06958160910393121,
+    "high": 0.06570512820512822,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 22,
+    "exposed_tasks": 15,
+    "exposed_groups": 15
+   },
+   "answer_query+empty_scalar|after_error|modify": {
+    "untested": "joint ablation missing or under-exposed on common tasks",
+    "runs": 66,
+    "exposed_runs": 12,
+    "exposed_tasks": 9,
+    "exposed_groups": 9
+   },
+   "answer_query+empty_scalar|after_error|query": {
+    "untested": "joint ablation missing or under-exposed on common tasks",
+    "runs": 154,
+    "exposed_runs": 10,
+    "exposed_tasks": 6,
+    "exposed_groups": 6
+   },
+   "answer_query+empty_scalar|after_success|any": {
+    "estimate": 0.0393939393939394,
+    "low": -0.024754230742223132,
+    "high": 0.10619469026548672,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 210,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "answer_query+empty_scalar|after_success|modify": {
+    "estimate": -0.005050505050505046,
+    "low": -0.0789578111946532,
+    "high": 0.05747126436781609,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "answer_query+empty_scalar|after_success|query": {
+    "estimate": 0.058441558441558454,
+    "low": -0.02813929028717759,
+    "high": 0.14692982456140352,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "answer_query+empty_scalar|any|any": {
+    "estimate": -0.015151515151515147,
+    "low": -0.10201375944910425,
+    "high": 0.06597386006289306,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "answer_query+empty_scalar|any|modify": {
+    "estimate": 0.025252525252525256,
+    "low": -0.10215053763440858,
+    "high": 0.17334027777777772,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "answer_query+empty_scalar|any|query": {
+    "estimate": -0.03246753246753246,
+    "low": -0.1504648297491039,
+    "high": 0.06910881801125701,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "answer_query+empty_scalar|initial|any": {
+    "estimate": -0.028787878787878782,
+    "low": -0.11166666666666666,
+    "high": 0.046668224299065406,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "answer_query+empty_scalar|initial|modify": {
+    "estimate": -0.005050505050505049,
+    "low": -0.07870370370370369,
+    "high": 0.08928571428571429,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "answer_query+empty_scalar|initial|query": {
+    "estimate": -0.038961038961038946,
+    "low": -0.15364667884199132,
+    "high": 0.05789664378337146,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_top1+insight|after_error|any": {
+    "untested": "joint ablation missing or under-exposed on common tasks",
+    "runs": 220,
+    "exposed_runs": 14,
+    "exposed_tasks": 9,
+    "exposed_groups": 9
+   },
+   "exp_top1+insight|after_error|modify": {
+    "untested": "joint ablation missing or under-exposed on common tasks",
+    "runs": 66,
+    "exposed_runs": 7,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "exp_top1+insight|after_error|query": {
+    "untested": "joint ablation missing or under-exposed on common tasks",
+    "runs": 154,
+    "exposed_runs": 7,
+    "exposed_tasks": 4,
+    "exposed_groups": 4
+   },
+   "exp_top1+insight|after_success|any": {
+    "estimate": -0.015151515151515142,
+    "low": -0.09201850620567371,
+    "high": 0.05555555555555555,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 210,
+    "exposed_tasks": 107,
+    "exposed_groups": 64
+   },
+   "exp_top1+insight|after_success|modify": {
+    "estimate": -0.020202020202020197,
+    "low": -0.12,
+    "high": 0.07352941176470588,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 61,
+    "exposed_tasks": 31,
+    "exposed_groups": 17
+   },
+   "exp_top1+insight|after_success|query": {
+    "estimate": -0.01298701298701298,
+    "low": -0.11458333333333333,
+    "high": 0.07534246575342468,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 149,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "exp_top1+insight|any|any": {
+    "estimate": -0.019696969696969692,
+    "low": -0.11504614846577257,
+    "high": 0.07258431085043983,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_top1+insight|any|modify": {
+    "estimate": -0.03535353535353535,
+    "low": -0.1111111111111111,
+    "high": 0.038461538461538464,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_top1+insight|any|query": {
+    "estimate": -0.012987012987012981,
+    "low": -0.14676933130955389,
+    "high": 0.11050772311212816,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "exp_top1+insight|initial|any": {
+    "estimate": -0.037878787878787866,
+    "low": -0.1223431393834129,
+    "high": 0.037237770928613995,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "exp_top1+insight|initial|modify": {
+    "estimate": -0.020202020202020197,
+    "low": -0.17143207282913162,
+    "high": 0.10683760683760685,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "exp_top1+insight|initial|query": {
+    "estimate": -0.04545454545454544,
+    "low": -0.15128205128205127,
+    "high": 0.04347826086956523,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "one_stmt+scope|after_error|any": {
+    "estimate": -0.015151515151515142,
+    "low": -0.08636649514008002,
+    "high": 0.0592303056791693,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 17,
+    "exposed_tasks": 10,
+    "exposed_groups": 10
+   },
+   "one_stmt+scope|after_error|modify": {
+    "untested": "joint ablation missing or under-exposed on common tasks",
+    "runs": 66,
+    "exposed_runs": 8,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "one_stmt+scope|after_error|query": {
+    "untested": "joint ablation missing or under-exposed on common tasks",
+    "runs": 154,
+    "exposed_runs": 9,
+    "exposed_tasks": 5,
+    "exposed_groups": 5
+   },
+   "one_stmt+scope|after_success|any": {
+    "estimate": -0.08333333333333331,
+    "low": -0.17182401880991136,
+    "high": -0.0038454198473282446,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 209,
+    "exposed_tasks": 106,
+    "exposed_groups": 63
+   },
+   "one_stmt+scope|after_success|modify": {
+    "estimate": -0.0202020202020202,
+    "low": -0.10416666666666667,
+    "high": 0.056741913163812434,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 58,
+    "exposed_tasks": 30,
+    "exposed_groups": 16
+   },
+   "one_stmt+scope|after_success|query": {
+    "estimate": -0.11038961038961038,
+    "low": -0.2304561982073397,
+    "high": 1.626799591430077e-17,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 151,
+    "exposed_tasks": 76,
+    "exposed_groups": 47
+   },
+   "one_stmt+scope|any|any": {
+    "estimate": -0.019696969696969692,
+    "low": -0.11698803191489361,
+    "high": 0.07077676081949327,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "one_stmt+scope|any|modify": {
+    "estimate": -0.1111111111111111,
+    "low": -0.27419354838709675,
+    "high": -0.008547008547008544,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "one_stmt+scope|any|query": {
+    "estimate": 0.01948051948051949,
+    "low": -0.1056338028169014,
+    "high": 0.12766072579902366,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   },
+   "one_stmt+scope|initial|any": {
+    "estimate": -0.10151515151515149,
+    "low": -0.17003367003367,
+    "high": -0.037037037037037035,
+    "n_tasks": 110,
+    "n_groups": 67,
+    "runs": 220,
+    "exposed_runs": 220,
+    "exposed_tasks": 110,
+    "exposed_groups": 67
+   },
+   "one_stmt+scope|initial|modify": {
+    "estimate": -0.020202020202020197,
+    "low": -0.15476190476190474,
+    "high": 0.08333333333333334,
+    "n_tasks": 33,
+    "n_groups": 19,
+    "runs": 66,
+    "exposed_runs": 66,
+    "exposed_tasks": 33,
+    "exposed_groups": 19
+   },
+   "one_stmt+scope|initial|query": {
+    "estimate": -0.13636363636363635,
+    "low": -0.21642412935323377,
+    "high": -0.056909373505499766,
+    "n_tasks": 77,
+    "n_groups": 48,
+    "runs": 154,
+    "exposed_runs": 154,
+    "exposed_tasks": 77,
+    "exposed_groups": 48
+   }
+  }
+ }
+}
