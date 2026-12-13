@@ -1,0 +1,5 @@
+# Experiment fingerprints hash source and data bytes on disk.
+*.py text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
+*.parquet binary

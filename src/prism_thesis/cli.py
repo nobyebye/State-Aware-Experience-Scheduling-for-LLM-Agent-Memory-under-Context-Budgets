@@ -77,14 +77,17 @@ def mysql_lock(base_port: int, lock_dir: str | None = None):
 
     容器按端口命名（prism-mysql-<端口>），启动前会删除同名容器，
     所以两个程序同时运行会互相删除对方的数据库。程序退出时系统自动释放锁。"""
-    try:
-        import fcntl
-    except ImportError:                  # Windows 没有 fcntl，不做保护
-        return open(os.devnull, 'w')
     import tempfile
     f = open(Path(lock_dir or tempfile.gettempdir()) / f'prism-mysql-{base_port}.lock', 'a+')
     try:
-        fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if os.name == 'nt':
+            import msvcrt
+            # Windows 锁定从当前位置开始的字节。每个进程都要锁住第一个字节。
+            f.seek(0)
+            msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError:
         f.close()
         return None
